@@ -1,10 +1,22 @@
 # T-BOOSTER
 
-**v1.1.2** · **Windows 10 / 11** · **Türkçe arayüz** · **TarikPro43391**
+**v1.1.5** · **Windows 10 / 11** · **Türkçe arayüz** · **TarikPro43391**
 
 T-BOOSTER, Windows için bir performans ve sistem bakım uygulamasıdır. Donanım kullanımını canlı izleyebilir, oyun ayarlarını yönetebilir, disk sağlığını inceleyebilir ve yedeklenen sistem değişikliklerini geri alabilirsin.
 
-## v1.1.2 yenilikleri
+## v1.1.5 yenilikleri
+
+Yükleme, ilerleme ve kaydırma çubukları artık yuvarlak kenarlı. Açılış ekranı, işlem göstergeleri ve canlı donanım çubukları aynı stili kullanıyor.
+
+| Yeni özellik | Nereden kullanılır? |
+| --- | --- |
+| **Favori sayfalar** | Sol menüde **Favoriler** üzerinden açık olan sayfayı ekle veya çıkar. |
+| **Günlükte arama** | **İşlem Günlüğü → Günlükte ara** ile oturum kayıtlarını filtrele. |
+| **Sistem özetini dışa aktarma** | **Uygulama ve Krediler → Özeti TXT olarak kaydet**. |
+| **Tema tercihini hatırlama** | Koyu / Açık seçimin bir sonraki açılışta kullanılır. |
+| **Azaltılmış hareket** | **Uygulama ve Krediler → Azaltılmış hareket** ile arayüz animasyonlarını azalt. |
+
+### v1.1.2
 
 - **VPN kategorisi** · Sol menüde **Kontrol Merkezi**’nin hemen altında yer alıyor. **Erişim Engeli Açma** düğmesi, GoodbyeDPI’ın `turkey_dnsredir.cmd` profilini geçici olarak çalıştırıyor. Aynı düğmeye tekrar basınca veya T-BOOSTER kapanınca oturum sona eriyor.
 - **Güncellenen logolar** · Kontrol Merkezi’ndeki **Intel Maksimum Performans** kartında Intel logosu görünüyor. Intel, AMD ve NVIDIA logoları yüksek DPI için güncellendi.
@@ -15,14 +27,14 @@ T-BOOSTER, Windows için bir performans ve sistem bakım uygulamasıdır. Donan�
 
 **Gereksinimler** · Windows 10 veya 11 ve Tkinter içeren Python 3.10 veya üzeri.
 
-1. `T-BOOSTER-v1.1.2.zip` dosyasının tamamını bir klasöre çıkar.
+1. `T-BOOSTER-v1.1.5.zip` dosyasının tamamını bir klasöre çıkar.
 2. Çıkardığın klasörde `t-booster.bat` dosyasını aç.
 3. Windows yönetici izni istediğinde onayla.
 
 Terminalden başlatmak için uygulama klasöründe şu komutu çalıştırabilirsin.
 
 ```powershell
-python T_BOOSTER_V1_1_2.py
+python T_BOOSTER_V1_1_5.py
 ```
 
 Masaüstü kısayolu için `T_BOOSTER_KISAYOL_OLUSTUR.bat` dosyasını kullan.
